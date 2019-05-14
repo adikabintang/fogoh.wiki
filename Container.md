@@ -7,5 +7,5 @@
 What is "docker manifest"?
 - Answer: [here](https://stackoverflow.com/questions/47006220/what-is-a-container-manifest)
 
-For the graphical representation of docker manifest list, see [this slide](https://www.slideshare.net/PhilEstes/containerd-internals-building-a-core-container-runtime) page 12.
+A more detailed article on docker multiarch and manifest list is [here](https://blog.docker.com/2017/11/multi-arch-all-the-things/) 
 
