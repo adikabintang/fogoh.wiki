@@ -9,3 +9,10 @@ What is "docker manifest"?
 
 A more detailed article on docker multiarch and manifest list is [here](https://blog.docker.com/2017/11/multi-arch-all-the-things/) 
 
+# Containerd?
+This project uses lightweight Kubernetes or k3s. One of the differences between the standard kubernetes and k3s is k3s uses containerd as the default container runtime. 
+
+What's the difference? Answer: [here](https://www.reddit.com/r/docker/comments/bf9vj8/difference_between_containerd_and_docker_runtime/)
+
+Containerd provides the subset features of docker (which makes it lighter than docker). For example, it does not have network management. Hence, we cannot create a swarm with containerd. In kubernetes, network management is provided by network plugins/CNI. So we don't need it.
+
